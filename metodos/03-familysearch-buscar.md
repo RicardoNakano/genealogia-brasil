@@ -61,6 +61,14 @@ Achou a folha? Ponha `?view=fullText` no fim do endereço da imagem: a transcri�
   4. Um nome raro da família está ali? Abra a imagem e leia nome, data e parentesco.
 
   Exemplo inventado: o óbito de Rita Curió, de 1986, está no índice como "Fita", de 1810. A busca pelo marido, Bento Jatobá, mostra o registro, com ele como filho dela. *Engana* porque nome comum traz muitos homônimos: sem um segundo nome que bata, é outra família. O papel também pode citar filhos vivos: não use os dados deles. Testado em um óbito do Rio Grande do Sul, em 29/12/2026: várias buscas pelo nome da falecida, lendo só a primeira página de cada, não o mostraram, e a busca pelo marido mostrou. Dica de [bruschu](https://github.com/bruschu), no [PR 232](https://github.com/jotage0410/genealogia-brasil/pull/232).
+- **O óbito não aparece pelo nome? Ele pode estar no nome do pai ou da mãe.** O índice do [Registro Civil de São Paulo, 1925 a 2023](https://www.familysearch.org/search/collection/2765317), foi feito por computador. Na Declaração de Óbito, um formulário cheio de campos, ele pode pegar o nome da mãe como se fosse o do falecido.
+  1. Em Pesquisa, Registros, ponha só o sobrenome da família e, nos campos dos pais, o primeiro nome do pai e o da mãe. Não use filtro de coleção nem o ano.
+  2. Procure na lista alguém com o nome do pai ou da mãe. Não descarte pelo sexo, pela idade nem pelo ano.
+  3. Compare o **dia e o mês** de nascimento com os da pessoa que você procura.
+  4. Bateu? Abra a imagem. O formulário traz nome, nascimento, pais e cemitério.
+  5. Confirme na busca de texto completo, com `+` antes de cada palavra: `+Bento +Jatobá +Cidade`. Ela mostra também livros cuja imagem só abre em um Centro FamilySearch, e aí você já sabe que livro pedir.
+
+  Exemplo inventado: o óbito de Bento Jatobá, nascido em 5 de março de 1908, filho de Gaspar e Rita, não aparece. No índice há "Rita Jatobá", mulher, 31 anos, nascida em 5 de março de 1951, filha de Gaspar. A imagem é o óbito de Bento. *Engana* porque o índice inventa anos e idades: só a imagem decide. O próprio papel pode trocar o pai pela mãe. O formulário tem endereço e causa da morte: não copie isso para a árvore. Testado em 29/12/2026, em um óbito de imigrante dos anos 1990: pelo nome dele, a busca de registros não mostrou o óbito nos primeiros resultados; pelos pais, foi o primeiro da lista.
 - **Óbito de imigrante com o sobrenome pela metade? Busque só o começo, com curinga.** O cartório escrevia o que ouvia, e às vezes parava no meio do sobrenome.
   1. Junte os jeitos em que o sobrenome já apareceu nos papéis. Pegue as primeiras letras de cada um e ponha `*` no fim. Faça uma busca para cada começo.
   2. No nome, use o pedaço que vale nas duas línguas: `franc*` pega Francesco e Francisco. Quando o nome muda todo, como Giuseppe e José, faça duas buscas.
